@@ -1,17 +1,16 @@
 ---
-title: About Me
+title:Jigme Palden Sinngye
 ---
 
 # About Me
 
-<!-- ============================================================
-     INSTRUCTIONS: Replace placeholder text below with your info.
-     To use a Google Drive profile photo, see the image section.
-     ============================================================ -->
+
+     hello I am jigme palden singye, I study in grade 8 and I am from Paro.I love to create new things.
+     
 
 <div class="profile-section" markdown>
 
-<!-- ── Profile Photo ─────────────────────────────────────────
+
      To embed a photo from Google Drive:
      1. Upload your photo to Google Drive
      2. Right-click → Share → "Anyone with the link"
@@ -69,10 +68,11 @@ I am jigme palden singye.I came form paro and I have intrest on robots as i am s
 
 ## 🌟 Interests
 
-- 🔬 **Research Area 1** — Brief description of your interest
-- 🎨 **Creative Hobby** — Brief description
-- 🏃 **Sports / Activity** — Brief description
-- 📚 **Reading / Learning** — Brief description
+- 🔬 **Research Area - I am currently working on a project called RFID attendence system where you have to scan the card to a RFID card.The RFId card scan the card and mark the student as attend.
+- 🎨 **Creative Hobby** — My hobbies are to paly sport like volleyball,football and basketball.I also love to create new things like robot and many other elecrtonic devices.
+- 🏃 **Sports / Activity** — I am a fan of sport and I mostly play volleyball and badminton.
+60% of my time in the royal academy goes to sport.
+- 📚 **Reading / Learning** — I rally do not like reading but I have read cople of books like "The Charle and The Chocolate factory" and "Narnia". I have learn many new things in the fab lab like how to 3d design,laser cut and many other things.
 
 <hr class="section-divider">
 
