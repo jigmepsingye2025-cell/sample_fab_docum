@@ -155,3 +155,4 @@ nav:
   - Projects:
       - Overview: projects/index.md
       - Rfidcard: projects/rfidcard.md
+      - Fable: projects/Fable.md
