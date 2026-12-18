@@ -156,3 +156,4 @@ nav:
       - Overview: projects/index.md
       - Rfidcard: projects/rfidcard.md
       - Fable: projects/fable.md
+      - Water level alarm: : projects/water level alarm.md
