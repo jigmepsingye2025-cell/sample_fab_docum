@@ -74,6 +74,10 @@ This is the inside layout of the design that I first planned on paper.
 
 ![Inside Design](https://drive.google.com/thumbnail?id=1TQr0DaeDFYgjxZrCPKrscvgF1LZcCtjM&sz=w800)
 
+## How It Works.
+
+From the outside of the design there is a cylinder shape button,when you press the shape,the cylinder press the pushbutton.we have to keep pressig the button to use the  INMP441 Microphone so,it recoard our voice and than it takes it back to the ESP32 and decides what to show in the OLED.  
+
 ## Why Did I Choose This Kind of Design?
 
 I chose this design because Fable is an AI assistant, similar to Gemini and ChatGPT. Therefore, I wanted to give it a robot-like appearance to make it look friendly, modern, and intelligent.
