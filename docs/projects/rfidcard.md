@@ -57,17 +57,17 @@ This Is The Code For The RFID System
 
 ```
 
-#include <SPI.h>
-#include <MFRC522.h>
-#include <FS.h>
-#include <LittleFS.h>
+include <SPI.h>
+include <MFRC522.h>
+include <FS.h>
+include <LittleFS.h>
 
 // Pin Definitions
-#define SS_PIN    5   // SDA pin on RC522
-#define RST_PIN   22  // RST pin on RC522
-#define BLUE_LED  2   // Access Granted LED
-#define RED_LED   4   // Access Denied LED
-#define BUZZER    15  // Buzzer pin
+define SS_PIN    5   // SDA pin on RC522
+define RST_PIN   22  // RST pin on RC522
+define BLUE_LED  2   // Access Granted LED
+define RED_LED   4   // Access Denied LED
+define BUZZER    15  // Buzzer pin
 
 MFRC522 mfrc522(SS_PIN, RST_PIN);
 
