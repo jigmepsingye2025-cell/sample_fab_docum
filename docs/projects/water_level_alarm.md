@@ -104,4 +104,4 @@ void loop() {
 
 ## Conclusion
 
-This water level alarm is a simple and useful project that can help people monitor water levels. It uses basic electronic components to detect water and provide both sound and visual warnings.
+This water level alarm is a simple and useful project that can help people monitor water levels. It uses basic electronic components to detect water and provide both sound and visual warnings..
