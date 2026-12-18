@@ -90,7 +90,8 @@ I chose this design because Fable is an AI assistant, similar to Gemini and Chat
 
 The following Arduino code is used to control Fable. It connects the ESP32 to Wi-Fi, communicates with the Gemini API, and displays answers on the OLED screen.
 
-```cpp
+```
+
 #include <WiFi.h>
 #include <HTTPClient.h>
 #include <ArduinoJson.h>
